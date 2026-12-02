@@ -46,12 +46,28 @@
       <artifactId>jira-pro-issue-create-ui</artifactId>
       <version>${project.version}</version>
       <type>xar</type>
+      <exclusions>
+        <!-- See the exclusion on jira-pro-oauth-ui. -->
+        <exclusion>
+          <groupId>org.checkerframework</groupId>
+          <artifactId>checker-qual</artifactId>
+        </exclusion>
+      </exclusions>
     </dependency>
     <dependency>
       <groupId>com.xwiki.jirapro</groupId>
       <artifactId>jira-pro-oauth-ui</artifactId>
       <version>${project.version}</version>
       <type>xar</type>
+      <exclusions>
+        <!-- checker-qual comes from the JIRA macro. It's included in XWiki 15.10 and 16.10, but not since 17.10, so the
+             offline install fails there. JIRA Pro works without it, so it's safe to exclude. This exclusion can be
+             dropped when the JIRA contrib stops requiring checker-qual or makes it optional. -->
+        <exclusion>
+          <groupId>org.checkerframework</groupId>
+          <artifactId>checker-qual</artifactId>
+        </exclusion>
+      </exclusions>
     </dependency>
   </dependencies>
 </project>
