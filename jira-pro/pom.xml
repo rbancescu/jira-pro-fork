@@ -52,6 +52,14 @@
       <artifactId>jira-pro-oauth-ui</artifactId>
       <version>${project.version}</version>
       <type>xar</type>
+      <exclusions>
+        <!-- checker-qual comes from the JIRA macro. Some XWiki versions don't bundle it, so the offline install fails.
+             Can be dropped when the JIRA contrib stops requiring checker-qual -->
+        <exclusion>
+          <groupId>org.checkerframework</groupId>
+          <artifactId>checker-qual</artifactId>
+        </exclusion>
+      </exclusions>
     </dependency>
   </dependencies>
 </project>
