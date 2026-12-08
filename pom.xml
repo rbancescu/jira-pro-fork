@@ -43,9 +43,9 @@
     <tag>HEAD</tag>
   </scm>
   <properties>
-    <licensing.version>1.32.4</licensing.version>
-    <jira.version>11.1.7</jira.version>
-    <oidc.version>2.27.0</oidc.version>
+    <licensing.version>1.33.1</licensing.version>
+    <jira.version>11.1.9</jira.version>
+    <oidc.version>2.31.0</oidc.version>
     <xwiki.extension.category>application</xwiki.extension.category>
   </properties>
   <modules>
@@ -64,7 +64,7 @@
         theoretically defining the dependency management in OIDC should be enough, but it seems not it's why it's
         declared here
         -->
-        <version>10.9.1</version>
+        <version>10.10</version>
       </dependency>
       <dependency>
         <groupId>org.xwiki.commons</groupId>
